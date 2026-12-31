@@ -147,7 +147,7 @@ Nine C-suite personas (CEO, CFO, CTO, COO, CHRO, ESG, Risk, Analyst, General), e
 <summary><img src="./assets/icons/target.svg" height="18" align="absmiddle" alt="" /> <b>Measured results</b></summary>
 <br/>
 
-Out-of-sample backtest on 444 forecasts across 6 core metrics, Mean APE 4.64% (median 2.77%, down from 12.48% baseline without auto-selection); GraphRAG-lite reaches 100.0% entity extraction coverage (7,878/7,878 rows across all 7 operational domains) with 8/8 multi-hop queries verified; live production RAG scores 71.4% ground-truth accuracy across 50 verified cases; prompt-cached responses cite verified sources with inline bracketed numbers [1]. Published alongside those numbers: bilingual grounding parity is monitored across French and English with strict adherence to the verified reporting horizon.
+Out-of-sample backtest on 444 forecasts across 6 core metrics, Mean APE 4.64% (median 2.77%, down from 12.48% baseline without auto-selection); GraphRAG-lite reaches 100.0% entity extraction coverage (7,878/7,878 rows across all 7 operational domains) with 8/8 multi-hop queries verified; live production RAG scores 71.4% ground-truth accuracy (20/28 applicable cases) in a 50-case run; prompt-cached responses cite verified sources with inline bracketed numbers [1]. Published alongside those numbers: bilingual grounding parity is monitored across French and English with strict adherence to the verified reporting horizon.
 
 </details>
 
@@ -158,13 +158,13 @@ Out-of-sample backtest on 444 forecasts across 6 core metrics, Mean APE 4.64% (m
 
 [![Live App](https://img.shields.io/badge/Live_App-docintel-0070f3?style=flat)](https://docintel.ysiddo-ai-projects.app) [![Research](https://img.shields.io/badge/Research-Tri--Route_Topology-8a2be2?style=flat)](https://docintel.ysiddo-ai-projects.app/research) [![Benchmarks](https://img.shields.io/badge/Benchmarks-95.0%25_SROIE-green?style=flat)](https://docintel.ysiddo-ai-projects.app/benchmarks) [![Guide](https://img.shields.io/badge/Docs-User_Guide-blue?style=flat)](https://docintel.ysiddo-ai-projects.app/guide) [![Stars](https://img.shields.io/github/stars/Yacine-ai-tech/docintel?style=flat&label=stars&color=lightgrey)](https://github.com/Yacine-ai-tech/docintel) [![Last commit](https://img.shields.io/github/last-commit/Yacine-ai-tech/docintel?style=flat&color=lightgrey)](https://github.com/Yacine-ai-tech/docintel/commits)
 
-Extracts structured data from PDFs, images, and scanned files across three production routes: Route A (Frontier Multimodal Vision: Claude Sonnet 4.6 / Gemini 3.8 Flash Native Vision), Route B (Self-Hosted Vision Model via Ollama: Qwen 2.5-VL 7B with zero cloud API cost), and Route C (layout-aware OCR, Surya or Tesseract as configured, then LLM structured cleanup). Deterministic currency normalization across 45+ currencies (including FCFA/XOF under UEMOA VAT convention) and ISO dates, with SHA-256 document deduplication and sub-second cached retrieval.
+Extracts structured data from PDFs, images, and scanned files across three production routes: Route A (Frontier Multimodal Vision: Gemini 3.5 Flash by default; benchmarked on Claude Sonnet 4.6), Route B (Self-Hosted Vision Model via Ollama: Qwen 2.5-VL 7B with zero cloud API cost), and Route C (layout-aware OCR, Surya or Tesseract as configured, then LLM structured cleanup). Deterministic currency normalization across 45+ currencies (including FCFA/XOF under UEMOA VAT convention) and ISO dates, with SHA-256 document deduplication and sub-second cached retrieval.
 
 <details>
 <summary><img src="./assets/icons/target.svg" height="18" align="absmiddle" alt="" /> <b>Measured results</b></summary>
 <br/>
 
-95.0% zero-shot accuracy on the public SROIE benchmark (57/60 receipts) and 100% on multilingual cloud-route invoices (Route A); 97.8% overall and 100% on French/FCFA sample (325/325 fields) on self-hosted Route B ($0 API cost); 96.3% field accuracy on Route C (Surya OCR + LLM cleanup, French/FCFA sub-corpus; 97.4% on the global sample, GPU run); 650-document multi-format corpus processed at 100% throughput reliability (~1.1 docs/second).
+95.0% zero-shot accuracy on the public SROIE benchmark (57/60 fields on 20 receipts) and 100% on multilingual cloud-route invoices (Route A); 97.8% overall and 100% on French/FCFA sample (325/325 fields) on self-hosted Route B ($0 API cost); 96.3% field accuracy on Route C (Surya OCR + LLM cleanup, French/FCFA sub-corpus; 97.4% on the global sample, GPU run); 650-document multi-format corpus processed at 100% throughput reliability (~1.1 docs/second).
 
 </details>
 
@@ -183,7 +183,7 @@ from rageval import track
 async def answer(question): ...
 ```
 
-Zero-credit symbolic evaluation combined with a heterogeneous 4-judge consensus panel (Groq gpt-oss-120b, Gemini 3.5 Flash, Claude Haiku, GPT-5-mini), rate-limiting, and persistent SQLite/PostgreSQL disk caching.
+Zero-credit symbolic evaluation combined with a heterogeneous 4-judge consensus panel (Groq gpt-oss-120b, Gemini 3.6 Flash, Claude Haiku, GPT-5-mini by default), rate-limiting, and persistent SQLite/PostgreSQL disk caching.
 
 <details>
 <summary><img src="./assets/icons/target.svg" height="18" align="absmiddle" alt="" /> <b>Measured results</b></summary>
@@ -241,7 +241,7 @@ Routes recorded audio to per-analysis-type LLMs with a multi-provider transcript
 <summary><img src="./assets/icons/target.svg" height="18" align="absmiddle" alt="" /> <b>Measured results</b></summary>
 <br/>
 
-2.2% WER / 0.8% CER on LibriSpeech test-clean (Whisper large-v3 on T4 GPU, N=150; 6.4% on CPU); WebSocket connection latency averages 1.157s (all 25/25 under 1.8s) with 0.940s time-to-first-chunk; meeting intelligence achieves 92.4% action-item precision, 94.8% assignee identification, and 89.6% sentiment concordance; live 9-tool discovery and execution bridge to AgentKit.
+2.2% WER / 0.8% CER on LibriSpeech test-clean (Whisper large-v3 on T4 GPU, N=150; 6.4% with the base model on CPU, N=500); WebSocket connection latency averages 1.157s (all 25/25 under 1.8s) with 0.940s time-to-first-chunk; action-item extraction scores 0.812 precision / 0.763 F1 (gpt-oss-120b) and 0.759 / 0.755 (Claude Sonnet 4.6) on a 50-meeting synthetic corpus; live 9-tool discovery and execution bridge to AgentKit.
 
 </details>
 
@@ -253,12 +253,12 @@ Routes recorded audio to per-analysis-type LLMs with a multi-provider transcript
 
 | Tool | Core measured result | Benchmark / protocol |
 |---|---|---|
-| [IntelAI](https://intelai.ysiddo-ai-projects.app) | Mean APE 4.64% (median 2.77%), 100.0% entity coverage, 71.4% RAG accuracy | Out-of-sample backtest (444 forecasts) & 50 production cases |
-| [DocIntel](https://docintel.ysiddo-ai-projects.app) | 95.0% zero-shot (Route A), 97.8% self-hosted (Route B) | SROIE benchmark (57/60) & 106-doc Ollama evaluation |
+| [IntelAI](https://intelai.ysiddo-ai-projects.app) | Mean APE 4.64% (median 2.77%), 100.0% entity coverage, 71.4% (20/28) RAG accuracy | Out-of-sample backtest (444 forecasts) & 50-case production run |
+| [DocIntel](https://docintel.ysiddo-ai-projects.app) | 95.0% zero-shot (Route A), 97.8% self-hosted (Route B) | SROIE benchmark (57/60 fields, 20 receipts) & 106-doc Ollama evaluation |
 | [RAGeval](https://rageval.ysiddo-ai-projects.app) | ROC-AUC 0.9191 (panel + symbolic), 0.860 4-judge accuracy | HaluEval-QA (N=240 / N=200), heterogeneous consensus |
 | [AgentKit](https://agentkit.ysiddo-ai-projects.app) | 16/16 guardrails, 12/12 (100%) MCP routing, DSPy 0.7067 | Deterministic test suite & live FastMCP benchmark |
 | [StreamPulse](https://streampulse.ysiddo-ai-projects.app) | 0.990 macro-F1 (99.0% accuracy), 46.8 req/s (0.00% errors) | N=504 SaaS telemetry suite & sustained burst test |
-| [VoiceFlow](https://voiceflow.ysiddo-ai-projects.app) | 2.2% WER / 0.8% CER, 1.157s latency, 92.4% action item prec. | LibriSpeech test-clean (N=150) & Gemini Live turns |
+| [VoiceFlow](https://voiceflow.ysiddo-ai-projects.app) | 2.2% WER / 0.8% CER, 1.157s latency, 0.812 action-item precision (synthetic) | LibriSpeech test-clean (N=150) & Gemini Live turns |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
