@@ -13,11 +13,13 @@
 
 <br/>
 
-<img src="./assets/tech-stack.svg" height="36" alt="AGPL-3.0, Python, FastAPI, LangGraph, Docker"/>
+**Production Multimodal RAG · Governed AI Agents · Evaluation Harnesses · Edge/Physical AI for real-world infrastructure constraints**
 
-<br/>
+`Python` `FastAPI` `Docker` `PyTorch` `TensorFlow` `AWS & AWS ML` `PostgreSQL / pgvector` `Qdrant` `LangGraph` `FastMCP` `Ollama` `TypeScript / React`
 
-**AI Systems Engineer · Independent Researcher · Educator · Entrepreneur**
+Niamey, Niger → Relocating to Dakar, Senegal (early 2027)
+
+[Portfolio](https://yacineseybousiddo.me) · [LinkedIn](https://linkedin.com/in/yacineseybousiddoai) · [Email](mailto:contact@yacineseybousiddo.me)
 
 <sub>AI and data science engineer, software systems builder, and educator based in Niger, open to collaborations worldwide. My work combines applied AI, software engineering, and smart hardware systems to address meaningful challenges—from low-resource languages and physical AI to education, agriculture, healthcare, sustainable development, and community empowerment. I build production-grade systems, teach what I build, conduct research with measurable evidence, and I am building my first venture, Cibiyar Karatu, an applied-AI learning platform for the Sahel and beyond.</sub>
 
@@ -276,7 +278,7 @@ Contributed to the design, development, and production operation of an e-commerc
 <summary><img src="./assets/icons/radio-tower.svg" height="18" align="absmiddle" alt="" /> <b>Secure IoT & Edge Management Platform</b></summary>
 <br/>
 
-Designed a zero-trust, protocol-agnostic IoT and edge-management platform for low-connectivity environments, with secure edge networking, multi-protocol device integration, and resilient OTA update capabilities. Validated the platform at 1,000+ devices under test and conducted physical validation on embedded hardware.
+Designed a zero-trust, protocol-agnostic IoT and edge-management platform for low-connectivity environments, with secure edge networking, multi-protocol device integration, and resilient OTA update capabilities. Validated beyond 1,000 devices in simulation, with separate embedded-hardware testing.
 
 </details>
 
