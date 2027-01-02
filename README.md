@@ -26,6 +26,16 @@ Languages: French and Hausa and Zarma (native), English (fluent)
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+## <img src="./assets/icons/compass.svg" height="26" align="absmiddle" alt="" /> Where to start
+
+| If you are hiring for | Open | What to try there |
+|---|---|---|
+| AI and LLM engineering | [RAGeval](https://rageval.ysiddo-ai-projects.app/evaluate) · [AgentKit](https://agentkit.ysiddo-ai-projects.app/tools) | Score a sample answer; see the approval gates on agent tools |
+| Product and full-stack engineering | [IntelAI](https://intelai.ysiddo-ai-projects.app) · [DocIntel](https://docintel.ysiddo-ai-projects.app) | Enter as a demo role and ask a question; extract the sample invoice |
+| Data engineering | [StreamPulse warehouse walkthrough](https://github.com/Yacine-ai-tech/StreamPulse/blob/master/docs/WAREHOUSE.md) | Schema, load, checks and measured query plans |
+| Integration, fraud and revenue assurance | [StreamPulse fraud controls](https://streampulse.ysiddo-ai-projects.app/fraud-controls) | Run the rules on invented mobile money traffic |
+| Speech applications | [VoiceFlow](https://voiceflow.ysiddo-ai-projects.app/analyze) | Analyze the sample transcript |
+
 ## Production Systems & Verified Benchmarks
 
 | System | What it does | Verified result |
